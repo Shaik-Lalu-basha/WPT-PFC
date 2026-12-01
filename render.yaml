@@ -3,14 +3,10 @@ services:
     name: wpt-pfc-lab
     runtime: docker
     plan: free
-  
     dockerfilePath: ./Dockerfile
     dockerContext: .
     healthCheckPath: /api/health
     envVars:
       - key: WPT_DATA_DIR
         value: /var/data
-    disk:
-      name: wpt-pfc-data
-      mountPath: /var/data
-      sizeGB: 1
+
