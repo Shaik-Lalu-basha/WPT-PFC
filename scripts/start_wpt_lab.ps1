@@ -36,4 +36,4 @@ for ($attempt = 0; $attempt -lt 30; $attempt++) {
 }
 if (-not $ready) { throw "Frontend did not become ready. Check .logs for details." }
 Start-Process "http://127.0.0.1:5173"
-Write-Output "WPT-PFC LAB is running at http://127.0.0.1:5173"
+Write-Output "WPT-PFC Project is running at http://127.0.0.1:5173"

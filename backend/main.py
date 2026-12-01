@@ -31,7 +31,7 @@ async def lifespan(_: FastAPI):
 
 
 app = FastAPI(
-    title="WPT-PFC LAB",
+    title="WPT-PFC Project",
     description="Reduced-order wireless EV charging engineering simulator.",
     version=MODEL_ID,
     lifespan=lifespan,

@@ -137,7 +137,7 @@ const initialConfig: Config = {
 };
 
 const navItems: { id: Page; label: string; icon: typeof LayoutDashboard }[] = [
-  { id: "overview", label: "Simulation lab", icon: LayoutDashboard },
+  { id: "overview", label: "Simulation", icon: LayoutDashboard },
   { id: "digital-twin", label: "3D digital twin", icon: Radio },
   { id: "experiments", label: "Experiments", icon: FlaskConical },
   { id: "reports", label: "Reports & data", icon: ArrowDownToLine },
@@ -235,13 +235,13 @@ function PlotPanel({
           layout={{
             autosize: true,
             height,
-            margin: { l: 48, r: 12, t: 10, b: 34 },
+            margin: { l: 56, r: 14, t: 12, b: 40 },
             paper_bgcolor: "rgba(0,0,0,0)",
             plot_bgcolor: "rgba(0,0,0,0)",
-            font: { color: "#687887", size: 10, family: "Segoe UI, sans-serif" },
-            legend: { orientation: "h", y: -0.22, x: 0, font: { size: 10 } },
-            xaxis: { gridcolor: "#e7ebef", zerolinecolor: "#d8dfe5", linecolor: "#d8dfe5", title: { text: xLabel, font: { size: 10, color: "#536575" } } },
-            yaxis: { gridcolor: "#e7ebef", zerolinecolor: "#d8dfe5", linecolor: "#d8dfe5", title: { text: yLabel, font: { size: 10, color: "#536575" } } },
+            font: { color: "#687887", size: 12, family: "Segoe UI, sans-serif" },
+            legend: { orientation: "h", y: -0.22, x: 0, font: { size: 12 } },
+            xaxis: { gridcolor: "#e7ebef", zerolinecolor: "#d8dfe5", linecolor: "#d8dfe5", title: { text: xLabel, font: { size: 12, color: "#536575" } } },
+            yaxis: { gridcolor: "#e7ebef", zerolinecolor: "#d8dfe5", linecolor: "#d8dfe5", title: { text: yLabel, font: { size: 12, color: "#536575" } } },
             showlegend: data.length > 1,
           }}
           config={{ displaylogo: false, responsive: true, modeBarButtonsToRemove: ["lasso2d", "select2d"] }}
@@ -462,7 +462,7 @@ export default function App() {
       <aside className="sidebar">
         <div className="brand">
           <div className="brand-mark"><Zap size={19} fill="currentColor" /></div>
-          <div><strong>WPT<span>-PFC</span> LAB</strong><small>ENGINEERING SIMULATOR</small></div>
+          <div><strong>WPT<span>-PFC</span> PROJECT</strong><small>ENGINEERING SIMULATOR</small></div>
         </div>
         <div className="side-label">WORKSPACE</div>
         <nav>
@@ -477,13 +477,13 @@ export default function App() {
             <div className={`status-dot ${apiStatus === "Online" ? "online" : ""}`} />
             <div><strong>Simulation API</strong><small>{apiStatus}</small></div>
           </div>
-          <div className="user-card"><div className="avatar">EE</div><div><strong>EEE PROJECT LAB</strong><small>JNTU Pulivendula</small></div><Settings2 size={16} /></div>
+          <div className="user-card"><div className="avatar">WP</div><div><strong>WIRELESS CHARGING PROJECT</strong><small>ENGINEERING SIMULATOR</small></div><Settings2 size={16} /></div>
         </div>
       </aside>
 
       <main className="main-area">
         <header className="topbar">
-          <div className="breadcrumb"><span>WPT-PFC LAB</span><b>/</b>{navItems.find((item) => item.id === page)?.label}</div>
+          <div className="breadcrumb"><span>WPT-PFC PROJECT</span><b>/</b>{navItems.find((item) => item.id === page)?.label}</div>
           <div className="topbar-actions">
             <span className="model-badge"><span /> REDUCED-ORDER MODEL</span>
             <button className="icon-button" title="Safety notice"><ShieldAlert size={17} /></button>
@@ -660,7 +660,7 @@ export default function App() {
           )}
 
           <footer className="footer">
-            <span>WPT-PFC LAB · software simulation</span>
+            <span>WPT-PFC PROJECT · software simulation</span>
             <span><i className="status-dot online" /> API {apiStatus} · WebSocket {streamStatus}</span>
             <span>Not a physical charger</span>
           </footer>

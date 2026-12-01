@@ -1,4 +1,4 @@
-# WPT-PFC LAB
+# WPT-PFC Project
 
 Advanced software prototype for studying AC input-current shaping, a
 series-series compensated wireless link, and battery CC-CV charging.
@@ -68,11 +68,12 @@ SQLAlchemy-compatible PostgreSQL URL.
 ## Render deployment
 
 The repository includes `render.yaml` and a multi-stage `Dockerfile`. Connect
-the repository to Render and deploy the `wpt-pfc-lab` web service. The
-Blueprint uses a persistent disk mounted at `/var/data`, so experiment
-history survives restarts. Render persistent disks require a paid service
-plan; if you need a no-disk plan, configure Render Postgres and set
-`DATABASE_URL` instead.
+the repository to Render and deploy the `wpt-pfc-project` web service. The
+Blueprint uses Render's free web-service plan without a persistent disk.
+The app and simulation remain available on that plan, but the service may
+spin down when idle and locally stored experiment history can be lost when
+the instance restarts or redeploys. Persistent experiment storage requires a
+paid Render disk or a separately configured database.
 
 The web service serves both the Vite build and the API from one HTTPS origin.
 Render exposes the application port through `PORT`; the container honors it.

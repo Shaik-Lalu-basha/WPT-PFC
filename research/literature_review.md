@@ -1,4 +1,4 @@
-# WPT-PFC LAB literature review
+# WPT-PFC Project literature review
 
 ## Scope and evidence standard
 

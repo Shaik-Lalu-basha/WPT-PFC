@@ -52,7 +52,7 @@ def create_pdf_report(name: str, result: dict[str, Any]) -> BytesIO:
         )
     )
     story = [
-        Paragraph("WPT-PFC LAB — Simulation Report", styles["Title"]),
+        Paragraph("WPT-PFC Project — Simulation Report", styles["Title"]),
         Spacer(1, 8),
         Paragraph(f"Experiment: {name}", styles["Heading2"]),
         Paragraph(

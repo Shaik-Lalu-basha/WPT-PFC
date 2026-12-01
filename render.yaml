@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: wpt-pfc-lab
+    name: wpt-pfc-project
     runtime: docker
     plan: free
     dockerfilePath: ./Dockerfile
@@ -9,4 +9,3 @@ services:
     envVars:
       - key: WPT_DATA_DIR
         value: /var/data
-
