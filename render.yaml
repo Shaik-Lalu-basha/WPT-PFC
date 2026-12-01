@@ -2,7 +2,8 @@ services:
   - type: web
     name: wpt-pfc-lab
     runtime: docker
-    plan: starter
+    plan: free
+  
     dockerfilePath: ./Dockerfile
     dockerContext: .
     healthCheckPath: /api/health
